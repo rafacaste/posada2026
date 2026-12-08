@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>¡Gracias! Posada Casa Simón de Betania</title>
+<meta name="claude:search" content="Página navideña de agradecimiento a quienes apoyaron con donativos la posada y la colecta de pants para la Casa Simón de Betania. Muestra que se superó la meta de 33 pants y una galería de fotos de la preparación y la posada, colgadas como fotos de una guirnalda de luces sobre un fondo verde pino con nieve.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Nunito:wght@400;600;800&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: cálido, agradecido, sencillo — como una tarjeta navideña escrita a mano
+   IDEA: una guirnalda de foquitos con fotos instantáneas colgadas con pinzas
+   PICTURE: cielo nocturno verde pino con nieve, estrella dorada y la palabra Gracias
+   COLOUR and TYPE: verde pino dominante, papel crema de apoyo, rojo nochebuena de acento; Fraunces + Nunito + Caveat para pies de foto
+   LAYOUT: portada a lo ancho, meta superada, historia en dos momentos, galería de guirnaldas, versículo, pie con contacto */
+:root{color-scheme:light dark;--pine:#0f3d2e;--pine2:#0a2b20;--paper:#fbf6ea;--ink:#1d2a24;--red:#c8102e;--gold:#e9b949;--snow:#ffffff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--pine2);color:var(--paper);font:17px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+h1,h2{font-family:Fraunces,Georgia,serif;line-height:1.05;text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,4.4vw,46px)}
+.band{padding:clamp(40px,6vw,88px) max(5vw,18px)}
+.wrap{max-width:1180px;margin:0 auto}
+#snow{position:fixed;inset:0;pointer-events:none;z-index:50}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<canvas id="snow" aria-hidden="true"></canvas>
+
+<style>
+.hero{position:relative;background:radial-gradient(120% 90% at 50% 0%,#1a5a43 0%,var(--pine) 45%,var(--pine2) 100%);text-align:center;overflow:hidden;padding-top:clamp(70px,9vw,120px)}
+.lights{position:absolute;top:0;left:0;width:100%;height:70px}
+.star{width:clamp(70px,10vw,110px);height:auto;filter:drop-shadow(0 0 22px rgba(233,185,73,.75));animation:glow 3s ease-in-out infinite}
+@keyframes glow{50%{filter:drop-shadow(0 0 38px rgba(233,185,73,1))}}
+.kicker{font-weight:600;opacity:.85;margin:10px 0 6px;font-size:16px}
+.hero h1{font-size:clamp(64px,13vw,150px);color:var(--gold);letter-spacing:-.01em;text-shadow:0 4px 0 rgba(0,0,0,.25)}
+.hero .sub{font-family:Fraunces,serif;font-size:clamp(22px,3vw,32px);margin:8px auto 0;max-width:22ch;line-height:1.2}
+.hero p.lead{max-width:62ch;margin:22px auto 0;font-size:18px;opacity:.95}
+.ground{display:block;width:100%;height:auto;margin-top:clamp(30px,5vw,60px);margin-bottom:-2px}
+</style>
+<header class="hero">
+  <svg class="lights" viewBox="0 0 1200 70" preserveAspectRatio="none" aria-hidden="true" id="topLights"></svg>
+  <svg class="star" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 4l12 32 34 2-27 21 10 33-29-19-29 19 10-33L4 38l34-2z" fill="#e9b949" stroke="#fff3c4" stroke-width="2"/></svg>
+  <div class="kicker">Renovación Carismática Católica en el Espíritu Santo</div>
+  <h1>¡Gracias!</h1>
+  <div class="sub">Esta Navidad, juntos abrigamos corazones</div>
+  <p class="lead">A cada persona que aportó un pants completo o una parte de su costo: gracias de todo corazón. Gracias a ustedes, la campaña de apoyo a la <b>Casa Simón de Betania</b> llegó a su meta… ¡y hasta sobró!</p>
+  <svg class="ground" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70 C200 30 360 100 560 66 S940 20 1140 60 1340 50 1440 40 V120 H0Z" fill="#fbf6ea"/></svg>
+</header>
+
+<style>
+.goal{background:var(--paper);color:var(--ink)}
+.goal .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(28px,5vw,70px);align-items:center}
+.goal h2{color:var(--pine)}
+.goal p{max-width:56ch}
+.meter{background:#fff;border-radius:22px;padding:28px;box-shadow:0 18px 40px -20px rgba(15,61,46,.45);border:2px solid #efe4c8}
+.big{font-family:Fraunces,serif;font-weight:800;font-size:clamp(64px,10vw,110px);line-height:1;color:var(--red)}
+.big small{font-size:.32em;color:var(--pine);font-weight:600;margin-left:8px}
+.bar{position:relative;height:30px;border-radius:99px;background:#efe4c8;margin:22px 0 10px;overflow:visible}
+.fill{position:absolute;inset:0 auto 0 0;width:0;border-radius:99px;background:repeating-linear-gradient(-45deg,var(--red) 0 14px,#e2364f 14px 28px);transition:width 1.8s cubic-bezier(.2,.8,.2,1)}
+.over{position:absolute;top:-34px;right:-6px;background:var(--gold);color:var(--ink);font-weight:800;font-size:14px;padding:4px 12px;border-radius:99px;white-space:nowrap;transform:rotate(4deg)}
+.mark{position:absolute;top:-6px;bottom:-6px;width:3px;background:var(--pine);border-radius:2px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
+.split div{background:var(--paper);border-radius:14px;padding:14px 16px}
+.split b{display:block;font-family:Fraunces,serif;font-size:32px;color:var(--pine);line-height:1.1}
+@media(max-width:760px){.goal .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band goal" id="meta">
+  <div class="wrap">
+    <div>
+      <h2>La meta se cumplió y la superamos</h2>
+      <p>Nos propusimos reunir <b>33 pants</b> para que nuestros hermanos de la Casa Simón de Betania pasaran abrigados esta temporada de frío. Con su generosidad no solo completamos la meta: alcanzó para más.</p>
+      <p>Cada aportación, grande o pequeña, se convirtió en un regalo envuelto con cariño y entregado en persona.</p>
+    </div>
+    <div class="meter" aria-label="Meta de 33 pants superada">
+      <div class="big">33 <small>pants · meta cumplida</small></div>
+      <div class="bar"><div class="fill" id="fill"></div><span class="mark" style="left:86%"></span><span class="over">¡y sobró!</span></div>
+      <div style="font-size:14px;color:#56655d">La línea marca la meta; la barra la rebasa.</div>
+      <div class="split">
+        <div><b>5</b>para adolescentes mujeres</div>
+        <div><b>28</b>para adultos</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.story{background:linear-gradient(var(--paper),#f3ead3);color:var(--ink);padding-top:0}
+.steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.step{background:#fff;border-radius:20px;padding:26px;border-top:6px solid var(--red);box-shadow:0 14px 30px -22px rgba(0,0,0,.4)}
+.step:nth-child(2){border-top-color:var(--pine)}
+.step .when{font-family:Caveat,cursive;font-size:26px;color:var(--red);line-height:1}
+.step:nth-child(2) .when{color:var(--pine)}
+.step h3{font-family:Fraunces,serif;font-size:26px;margin:6px 0 8px;color:var(--ink)}
+.step p{margin:0}
+@media(max-width:700px){.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band story">
+  <div class="wrap steps">
+    <article class="step">
+      <div class="when">3 de diciembre</div>
+      <h3>Manos a la obra</h3>
+      <p>Recibimos los pants, los acomodamos por tallas y los envolvimos uno por uno con papel navideño y moños dorados, hasta llenar el sillón de regalos.</p>
+    </article>
+    <article class="step">
+      <div class="when">6 de diciembre</div>
+      <h3>La posada</h3>
+      <p>Compartimos una convivencia llena de alegría con los hermanos de la Casa: comida, ponche, risas, gorros de Santa y la entrega de cada regalo, también a quienes no podían levantarse de su cama.</p>
+    </article>
+  </div>
+</section>
+
+<style>
+.gallery{background:var(--pine);position:relative}
+.gallery h2{color:var(--gold);text-align:center}
+.gallery .intro{text-align:center;max-width:56ch;margin:12px auto 0;opacity:.9}
+.row{position:relative;margin-top:clamp(40px,6vw,70px)}
+.row h3{font-family:Caveat,cursive;font-size:32px;color:var(--paper);margin:0 0 8px;text-align:center;font-weight:600}
+.wire{position:absolute;left:0;right:0;top:44px;height:40px;pointer-events:none}
+.pics{display:flex;flex-wrap:wrap;justify-content:center;gap:clamp(18px,3vw,34px);padding-top:34px}
+.pic{position:relative;background:var(--paper);padding:10px 10px 0;border-radius:4px;box-shadow:0 18px 28px -14px rgba(0,0,0,.6);width:clamp(150px,26vw,280px);transform:rotate(var(--r,0deg));transition:transform .3s;cursor:zoom-in;border:0;font:inherit;color:var(--ink)}
+.pic:hover,.pic:focus-visible{transform:rotate(0) scale(1.04);z-index:2}
+.pic:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+.pic::before{content:"";position:absolute;top:-16px;left:50%;width:14px;height:30px;margin-left:-7px;background:linear-gradient(#c79a52,#8a6634);border-radius:3px;box-shadow:0 2px 3px rgba(0,0,0,.4)}
+.ph{position:relative;aspect-ratio:4/3;background:#e7dcc2;overflow:hidden}
+.pic.tall .ph{aspect-ratio:3/4}
+.ph canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.ph::after{content:"";position:absolute;inset:0}
+.cap{font-family:Caveat,cursive;font-size:21px;line-height:1.15;padding:8px 4px 10px;text-align:center}
+.note{text-align:center;font-size:14px;opacity:.75;margin-top:40px}
+</style>
+<section class="band gallery" id="fotos">
+  <div class="wrap">
+    <h2>Así lucieron sus donativos</h2>
+    <p class="intro">Toque cualquier foto para verla en grande.</p>
+    <div id="rows"></div>
+    <p class="note">Las fotos se muestran solo para ver en esta página.</p>
+  </div>
+</section>
+
+<style>
+.verse{background:var(--paper);color:var(--ink);text-align:center}
+.verse blockquote{font-family:Fraunces,serif;font-size:clamp(24px,3.4vw,36px);line-height:1.3;max-width:30ch;margin:0 auto;color:var(--pine)}
+.verse cite{display:block;margin-top:16px;font-style:normal;color:#5c6b63;font-size:15px}
+.thanks{max-width:60ch;margin:34px auto 0;font-size:18px}
+</style>
+<section class="band verse">
+  <blockquote>“Cada uno dé como propuso en su corazón: no con tristeza, ó por necesidad; porque Dios ama el dador alegre.”</blockquote>
+  <cite>2 Corintios 9:7 · Reina-Valera 1909</cite>
+  <p class="thanks">Su generosidad abrigó mucho más que el cuerpo: llenó de alegría muchos corazones. Que el Niño Dios les devuelva multiplicado todo el amor que compartieron. <b>¡Feliz Navidad!</b></p>
+</section>
+
+<style>
+footer{background:var(--pine2);text-align:center;padding:44px max(5vw,18px) 56px}
+footer .who{font-family:Fraunces,serif;font-size:22px;color:var(--gold)}
+.contact{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 28px;margin-top:14px}
+.contact a{color:var(--paper);text-decoration:none;border-bottom:1px solid rgba(251,246,234,.4);white-space:nowrap}
+</style>
+<footer>
+  <div class="who">Casa Simón de Betania</div>
+  <div>Con cariño, Renovación Carismática Católica en el Espíritu Santo</div>
+  <div class="contact">
+    <a href="https://casasimondebetania.org">casasimondebetania.org</a>
+    <span>Informes: <span style="white-space:nowrap">81 1071 4209</span></span>
+  </div>
+</footer>
+
+<style>
+.lb{position:fixed;inset:0;background:rgba(5,20,14,.94);display:none;align-items:center;justify-content:center;z-index:40;padding:56px 12px 80px}
+.lb.on{display:flex}
+.lb canvas{max-width:100%;max-height:100%;width:auto;height:auto;border:8px solid var(--paper);border-radius:4px;pointer-events:none;box-shadow:0 20px 60px rgba(0,0,0,.6)}
+.lb .cap2{position:absolute;bottom:22px;left:0;right:0;text-align:center;font-family:Caveat,cursive;font-size:26px;padding:0 70px}
+.lbtn{position:absolute;width:48px;height:48px;border-radius:50%;border:0;background:rgba(251,246,234,.15);color:var(--paper);font-size:26px;cursor:pointer;display:grid;place-items:center}
+.lbtn:hover,.lbtn:focus-visible{background:var(--red);outline:none}
+.lbtn.x{top:12px;right:12px}.lbtn.p{left:12px;top:50%;margin-top:-24px}.lbtn.n{right:12px;top:50%;margin-top:-24px}
+@media(max-width:600px){.lbtn.p,.lbtn.n{top:auto;bottom:14px;margin:0}.lb .cap2{bottom:70px;padding:0 12px}}
+@media print{body{display:none}}
+body.hide .ph canvas,body.hide #lbc{filter:blur(28px) brightness(.6);opacity:.15}
+.ph canvas,#lbc{transition:filter .15s,opacity .15s}
+.shield{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);background:var(--red);color:#fff;font-weight:800;padding:14px 22px;border-radius:14px;z-index:60;display:none;text-align:center;max-width:90vw}
+body.hide .shield{display:block}
+</style>
+<div class="shield" aria-hidden="true">POR RESPETO A LA PRIVACIDAD DE LOS PACIENTES, NO COMPARTAS ESTAS IMÁGENES.</div>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Foto ampliada">
+  <canvas id="lbc"></canvas>
+  <div class="cap2" id="lbcap"></div>
+  <button class="lbtn x" id="lbx" aria-label="Cerrar">✕</button>
+  <button class="lbtn p" id="lbp" aria-label="Foto anterior">‹</button>
+  <button class="lbtn n" id="lbn" aria-label="Foto siguiente">›</button>
+</div>
+
+<script>
+{
+const rows=[
+  {t:"La invitación",p:[["f01","Así empezó todo",1]]},
+  {t:"Preparando los regalos",p:[["f02","Recibiendo y acomodando los pants"],["f03","¡El sillón lleno de regalos!"],["f04","Equipo de envoltura, misión cumplida"]]},
+  {t:"La posada",p:[["f05","Todos a la mesa"],["f11","Con gorro de Santa y mucha alegría"],["f13","Sonrisas y saludos"],["f12","Convivencia en la Casa"],["f08","Una foto con todos"],["f06","El regalo llegó hasta la cama"],["f07","Una sorpresa que da risa de felicidad",1],["f10","Gracias por recibirnos"]]}
+];
+const all=[];
+const rot=[-3,2.5,-1.5,3,-2,1.5,-2.5,2];
+document.getElementById('rows').innerHTML=rows.map(r=>`<div class="row"><h3>${r.t}</h3><svg class="wire" viewBox="0 0 1200 40" preserveAspectRatio="none"><path d="M0 4 Q300 40 600 14 T1200 6" fill="none" stroke="#2c5a46" stroke-width="3"/></svg><div class="pics">${r.p.map(([id,c,tall])=>{const i=all.push({id,c})-1;return `<button class="pic${tall?' tall':''}" style="--r:${rot[i%8]}deg" data-i="${i}" aria-label="Ver foto: ${c}"><div class="ph"><canvas data-id="${id}"></canvas></div><div class="cap">${c}</div></button>`}).join('')}</div></div>`).join('');
+
+/* Las fotos se pintan en canvas con marca de agua: no hay <img> que descargar */
+const cache={};
+function load(id){return cache[id]||(cache[id]=fetch('fotos/'+id+'.jpg').then(r=>r.blob()).then(b=>createImageBitmap(b)))}
+function paint(cv,bmp,maxW){
+  const s=Math.min(1,maxW/bmp.width);cv.width=Math.round(bmp.width*s);cv.height=Math.round(bmp.height*s);
+  const x=cv.getContext('2d');x.drawImage(bmp,0,0,cv.width,cv.height);
+  x.save();x.globalAlpha=.16;x.fillStyle='#fff';x.font=`600 ${Math.max(14,cv.width/22)}px Nunito,sans-serif`;x.translate(cv.width/2,cv.height/2);x.rotate(-.35);
+  for(let yy=-cv.height;yy<cv.height;yy+=cv.width/6)x.fillText('Casa Simón de Betania · Gracias',-cv.width*.75+(yy%2?40:0),yy);
+  x.restore();
+}
+function fit(cv){const ph=cv.parentElement,ar=cv.width/cv.height,box=ph.clientWidth/ph.clientHeight;cv.style.objectFit='cover'}
+const io=new IntersectionObserver(es=>{for(const e of es){if(!e.isIntersecting)continue;io.unobserve(e.target);const cv=e.target;load(cv.dataset.id).then(b=>{paint(cv,b,700);cv.style.objectFit='cover'}).catch(()=>{})}},{rootMargin:'300px'});
+document.querySelectorAll('.ph canvas').forEach(c=>io.observe(c));
+
+const lb=document.getElementById('lb'),lbc=document.getElementById('lbc'),lbcap=document.getElementById('lbcap');let cur=0;
+function show(i){cur=(i+all.length)%all.length;const it=all[cur];lbcap.textContent=it.c;load(it.id).then(b=>paint(lbc,b,1400)).catch(()=>{});lb.classList.add('on');document.getElementById('lbx').focus()}
+function close(){lb.classList.remove('on');const b=document.querySelector(`.pic[data-i="${cur}"]`);b&&b.focus()}
+document.getElementById('rows').addEventListener('click',e=>{const b=e.target.closest('.pic');if(b)show(+b.dataset.i)});
+document.getElementById('lbx').onclick=close;
+document.getElementById('lbp').onclick=()=>show(cur-1);
+document.getElementById('lbn').onclick=()=>show(cur+1);
+lb.addEventListener('click',e=>{if(e.target===lb)close()});
+
+/* Disuasión de copiado: clic derecho, arrastrar, selección y atajos */
+['contextmenu','dragstart','selectstart','copy','cut'].forEach(ev=>document.addEventListener(ev,e=>e.preventDefault()));
+document.addEventListener('keydown',e=>{
+  const k=e.key.toLowerCase(),m=e.ctrlKey||e.metaKey;
+  if(lb.classList.contains('on')){if(k==='escape')close();if(k==='arrowleft')show(cur-1);if(k==='arrowright')show(cur+1)}
+  if((m&&['s','u','p','c'].includes(k))||k==='f12'||(m&&e.shiftKey&&['i','j','c'].includes(k))){e.preventDefault()}
+});
+/* Esconder fotos ante posibles capturas (solo computadora) */
+const B=document.body;let ht;
+function hide(ms){B.classList.add('hide');clearTimeout(ht);if(ms)ht=setTimeout(()=>B.classList.remove('hide'),ms)}
+function unhide(){clearTimeout(ht);B.classList.remove('hide')}
+document.addEventListener('keydown',e=>{if(e.key==='PrintScreen'||e.key==='Meta'||e.key==='OS'||(e.metaKey&&e.shiftKey)||(e.ctrlKey&&e.shiftKey))hide()},true);
+document.addEventListener('keyup',e=>{if(e.key==='PrintScreen'){hide(2500);try{navigator.clipboard.writeText('')}catch(_){}}else if(!e.metaKey&&!e.shiftKey)setTimeout(()=>{if(document.hasFocus())unhide()},400)},true);
+addEventListener('blur',()=>hide());
+document.addEventListener('visibilitychange',()=>{if(document.hidden)hide()});
+addEventListener('focus',()=>setTimeout(unhide,300));
+['pointerdown','touchstart'].forEach(ev=>document.addEventListener(ev,()=>{if(document.hasFocus())unhide()},{passive:true}));
+
+/* Barra de la meta */
+const fill=document.getElementById('fill');
+new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){fill.style.width='100%';o.disconnect()}},{threshold:.4}).observe(fill);
+
+/* Foquitos de la portada */
+const tl=document.getElementById('topLights'),cols=['#e9b949','#c8102e','#5fd38d','#7fc8ff','#ffffff'];
+let s='<path d="M0 6 Q150 50 300 14 T600 14 T900 14 T1200 8" fill="none" stroke="#082018" stroke-width="3"/>';
+for(let i=0;i<24;i++){const xx=25+i*48.5,yy=14+Math.abs(Math.sin(i*.52))*24;s+=`<g><rect x="${xx-3}" y="${yy-2}" width="6" height="6" fill="#082018"/><ellipse cx="${xx}" cy="${yy+11}" rx="6" ry="9" fill="${cols[i%5]}"><animate attributeName="opacity" values="1;.35;1" dur="${1.4+(i%4)*.4}s" repeatCount="indefinite"/></ellipse></g>`}
+tl.innerHTML=s;
+
+/* Nieve */
+const sn=document.getElementById('snow'),sx=sn.getContext('2d');let fl=[],W,H;
+function rs(){W=sn.width=innerWidth;H=sn.height=innerHeight;fl=Array.from({length:Math.min(120,Math.round(W/10))},()=>({x:Math.random()*W,y:Math.random()*H,r:Math.random()*2.6+.8,v:Math.random()*.6+.3,d:Math.random()*6}))}
+rs();addEventListener('resize',rs);
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){(function f(){sx.clearRect(0,0,W,H);sx.fillStyle='rgba(255,255,255,.8)';for(const p of fl){p.y+=p.v;p.d+=.01;p.x+=Math.sin(p.d)*.4;if(p.y>H){p.y=-5;p.x=Math.random()*W}sx.beginPath();sx.arc(p.x,p.y,p.r,0,7);sx.fill()}requestAnimationFrame(f)})()}
+}
+</script>
+</body>
+</html>
